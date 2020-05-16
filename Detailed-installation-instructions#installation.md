@@ -1,0 +1,1 @@
+https://github.com/PhilipHaglund/ADCS/wiki/Detailed-installation-instructions#installation
